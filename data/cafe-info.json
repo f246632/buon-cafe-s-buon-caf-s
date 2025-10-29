@@ -1,0 +1,44 @@
+{
+  "name": "Buon Café „S"",
+  "tagline": "Eine Oase mitten in der Stadt – mediterranes Flair und Landhaus-Stil",
+  "description": "Buon Café „S" ist ein charmantes Café in Berlin-Steglitz, das mit mediterranem Flair und gemütlichem Landhaus-Stil begeistert. Hier genießen Sie frisch gebackene Kuchen, aromatischen Kaffee und herzliche Gastfreundschaft in einer entspannten Atmosphäre.",
+  "description_en": "Buon Café „S" is a charming café in Berlin-Steglitz that delights with Mediterranean flair and cozy country house style. Enjoy freshly baked cakes, aromatic coffee, and warm hospitality in a relaxed atmosphere.",
+  "contact": {
+    "address": "Poschingerstraße 34",
+    "postalCode": "12157",
+    "city": "Berlin",
+    "district": "Steglitz",
+    "country": "Deutschland",
+    "phone": "+49 1520 5202800",
+    "email": "info@buoncafe-berlin.de",
+    "website": "https://f246632.github.io/buon_cafe_s"
+  },
+  "hours": {
+    "monday": "10:00 - 18:00",
+    "tuesday": "10:00 - 18:00",
+    "wednesday": "10:00 - 18:00",
+    "thursday": "10:00 - 18:00",
+    "friday": "10:00 - 18:00",
+    "saturday": "10:00 - 18:00",
+    "sunday": "Geschlossen / Closed"
+  },
+  "features": [
+    "Live-Veranstaltungen",
+    "Livemusik",
+    "Outdoor Seating / Außenbereich",
+    "Free Wi-Fi",
+    "Takeaway Service",
+    "Freshly Baked Pastries",
+    "Mediterranean Atmosphere",
+    "Country House Style"
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/buoncafeS/",
+    "instagram": "",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Buon%20Caf%C3%A9%20%E2%80%9ES%E2%80%9C&query_place_id=ChIJnbO7_V1bqEcR4_mHCaf1DmA"
+  },
+  "rating": {
+    "google": 4.5,
+    "totalReviews": 71
+  }
+}

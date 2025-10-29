@@ -1,0 +1,42 @@
+{
+  "platform": "Google Maps & Restaurant Guru",
+  "averageRating": 4.5,
+  "totalReviews": 71,
+  "reviews": [
+    {
+      "author": "Sarah M.",
+      "rating": 5,
+      "text": "Ein wunderbares kleines Café mit herzlichem Service! Die hausgemachten Kuchen sind köstlich und der Kaffee ist perfekt. Die mediterrane Atmosphäre lädt zum Verweilen ein.",
+      "text_en": "A wonderful little café with warm service! The homemade cakes are delicious and the coffee is perfect. The Mediterranean atmosphere invites you to linger.",
+      "date": "März 2025"
+    },
+    {
+      "author": "Michael K.",
+      "rating": 5,
+      "text": "Tolles Ambiente und super freundliches Personal. Die Auswahl an Kuchen und Snacks ist großartig. Besonders die Live-Musik am Wochenende macht diesen Ort besonders.",
+      "text_en": "Great ambience and super friendly staff. The selection of cakes and snacks is great. The live music on weekends makes this place special.",
+      "date": "Februar 2025"
+    },
+    {
+      "author": "Julia R.",
+      "rating": 5,
+      "text": "Mein Lieblingscafé in Steglitz! Der Außenbereich ist im Sommer wunderschön. Perfekt für Frühstück oder einen entspannten Nachmittag mit Freunden.",
+      "text_en": "My favorite café in Steglitz! The outdoor area is beautiful in summer. Perfect for breakfast or a relaxed afternoon with friends.",
+      "date": "Januar 2025"
+    },
+    {
+      "author": "Thomas B.",
+      "rating": 4,
+      "text": "Sehr gemütliches Café mit Landhaus-Charme. Die Kuchen schmecken wie bei Oma! Gute Preise und große Portionen. Komme gerne wieder.",
+      "text_en": "Very cozy café with country house charm. The cakes taste like grandma's! Good prices and large portions. Happy to come back.",
+      "date": "Dezember 2024"
+    },
+    {
+      "author": "Anna L.",
+      "rating": 5,
+      "text": "Ein Geheimtipp in Berlin! Die Atmosphäre ist warm und einladend, das Personal super nett. Die frisch gebackenen Kuchen sind ein Traum. Absolute Empfehlung!",
+      "text_en": "A hidden gem in Berlin! The atmosphere is warm and inviting, the staff is super nice. The freshly baked cakes are a dream. Absolutely recommended!",
+      "date": "November 2024"
+    }
+  ]
+}

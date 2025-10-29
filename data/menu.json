@@ -1,0 +1,114 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Getränke / Coffee & Drinks",
+      "items": [
+        {
+          "name": "Espresso",
+          "price": "2.50",
+          "description": "Klassischer italienischer Espresso"
+        },
+        {
+          "name": "Cappuccino",
+          "price": "3.50",
+          "description": "Mit samtig-cremigem Milchschaum"
+        },
+        {
+          "name": "Latte Macchiato",
+          "price": "3.80",
+          "description": "In drei schönen Schichten"
+        },
+        {
+          "name": "Café Latte",
+          "price": "3.50",
+          "description": "Milder Milchkaffee"
+        },
+        {
+          "name": "Americano",
+          "price": "2.80",
+          "description": "Verlängerter Espresso"
+        },
+        {
+          "name": "Heiße Schokolade",
+          "price": "3.80",
+          "description": "Cremig und reichhaltig"
+        },
+        {
+          "name": "Verschiedene Teesorten",
+          "price": "3.20",
+          "description": "Auswahl an Schwarz-, Grün- und Kräutertees"
+        }
+      ]
+    },
+    {
+      "name": "Hausgemachte Kuchen / Homemade Cakes",
+      "items": [
+        {
+          "name": "Apfelkuchen",
+          "price": "4.50",
+          "description": "Mit Zimt und knuspriger Kruste"
+        },
+        {
+          "name": "Schokoladentorte",
+          "price": "4.80",
+          "description": "Intensiv schokoladig und saftig"
+        },
+        {
+          "name": "Käsekuchen",
+          "price": "4.50",
+          "description": "Klassisch cremig"
+        },
+        {
+          "name": "Zitronenkuchen",
+          "price": "4.20",
+          "description": "Frisch und leicht"
+        },
+        {
+          "name": "Schwarzwälder Kirschtorte",
+          "price": "5.20",
+          "description": "Mit Kirschen und Sahne"
+        },
+        {
+          "name": "Tages-Spezialität",
+          "price": "4.50",
+          "description": "Wechselnde hausgemachte Kreationen"
+        }
+      ]
+    },
+    {
+      "name": "Frühstück & Snacks / Breakfast & Snacks",
+      "items": [
+        {
+          "name": "Mediterranes Frühstück",
+          "price": "8.50",
+          "description": "Mit Oliven, Käse, Tomaten und frischem Brot"
+        },
+        {
+          "name": "Klassisches Frühstück",
+          "price": "7.80",
+          "description": "Brötchen, Aufschnitt, Marmelade, Butter"
+        },
+        {
+          "name": "Vegetarisches Frühstück",
+          "price": "8.20",
+          "description": "Mit Avocado, Hummus und Gemüse"
+        },
+        {
+          "name": "Croissant",
+          "price": "2.50",
+          "description": "Frisch und butterig"
+        },
+        {
+          "name": "Belegte Brötchen",
+          "price": "4.50",
+          "description": "Nach Wahl belegt"
+        },
+        {
+          "name": "Frische Salate",
+          "price": "7.50",
+          "description": "Wechselnde saisonale Auswahl"
+        }
+      ]
+    }
+  ]
+}
